@@ -10,6 +10,6 @@ Taiwan-based creator building AI tools and short-form video pipelines with Muse.
 ## What I do
 
 - AI short-form video, end to end: concept → script → AI visuals → Mandarin voiceover → subtitles → music → finished vertical video
-- Practical AI-agent workflows: making consumer AI subscriptions and Android apps work inside agent sandboxes
+- Practical AI-agent workflows: making consumer AI subscriptions work inside agent sandboxes
 
 Open to short-video commissions for shops and brands (restaurants, beauty, retail). Reach me through GitHub.
