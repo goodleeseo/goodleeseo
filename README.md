@@ -15,6 +15,10 @@ Taiwan-based creator building AI tools and short-form video pipelines. I focus o
 | **subtitle-toolkit** | Shift, merge, restyle, and burn in subtitles without wrestling with a full video editor | [goodleeseo/subtitle-toolkit](https://github.com/goodleeseo/subtitle-toolkit) | [v0.1.0](https://github.com/goodleeseo/subtitle-toolkit/releases/tag/v0.1.0) |
 | **social-image-kit** | Batch-crop images to Instagram / Facebook / YouTube sizes and add watermarks in one pass | [goodleeseo/social-image-kit](https://github.com/goodleeseo/social-image-kit) | [v0.1.0](https://github.com/goodleeseo/social-image-kit/releases/tag/v0.1.0) |
 | **site-header-check** | Check and score a website's security headers so small sites can spot missing protections quickly | [goodleeseo/site-header-check](https://github.com/goodleeseo/site-header-check) | [v0.1.0](https://github.com/goodleeseo/site-header-check/releases/tag/v0.1.0) |
+| **silence-cut-tool** | Automatically cut silent pauses out of video/audio with FFmpeg silencedetect (adjustable threshold, min-length, padding) | [goodleeseo/silence-cut-tool](https://github.com/goodleeseo/silence-cut-tool) | [v0.1.0](https://github.com/goodleeseo/silence-cut-tool/releases/tag/v0.1.0) |
+| **speech-to-subtitle** | Transcribe speech to SRT/WebVTT subtitles with Whisper on CPU (faster-whisper), selectable model size and language | [goodleeseo/speech-to-subtitle](https://github.com/goodleeseo/speech-to-subtitle) | [v0.1.0](https://github.com/goodleeseo/speech-to-subtitle/releases/tag/v0.1.0) |
+| **face-blur-tool** | Detect and mosaic/blur faces in images and videos for privacy (OpenCV YuNet, fully offline) | [goodleeseo/face-blur-tool](https://github.com/goodleeseo/face-blur-tool) | [v0.1.0](https://github.com/goodleeseo/face-blur-tool/releases/tag/v0.1.0) |
+| **qr-menu-card** | Generate printable QR table cards for shops — menu, LINE, Google review, Wi-Fi — as 300 DPI PNG + PDF | [goodleeseo/qr-menu-card](https://github.com/goodleeseo/qr-menu-card) | [v0.1.0](https://github.com/goodleeseo/qr-menu-card/releases/tag/v0.1.0) |
 
 ### 產品一覽（繁體中文）
 
@@ -23,6 +27,10 @@ Taiwan-based creator building AI tools and short-form video pipelines. I focus o
 - **subtitle-toolkit** — 字幕平移、合併、轉樣式與燒錄。
 - **social-image-kit** — 圖片批次裁成 IG / FB / YouTube 尺寸並加浮水印。
 - **site-header-check** — 網站安全標頭檢查與評分。
+- **silence-cut-tool** — 自動剪掉影片／音訊中的靜音停頓（FFmpeg silencedetect）。
+- **speech-to-subtitle** — 語音轉 SRT／WebVTT 字幕（Whisper CPU 版，可選模型大小與語言）。
+- **face-blur-tool** — 人臉偵測與馬賽克／模糊匿名化（OpenCV YuNet，全程離線）。
+- **qr-menu-card** — 店家 QR 桌卡產生器：菜單、LINE、Google 評價、Wi-Fi，300 DPI PNG + PDF 可直接列印。
 
 ## 📦 Other Open Projects
 
